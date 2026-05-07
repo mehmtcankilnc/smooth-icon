@@ -1,0 +1,16 @@
+import * as React from "react";
+import type { SVGProps } from "react";
+export interface WebIconProps extends React.SVGProps<SVGSVGElement> {
+  size?: number | string;
+}
+const SvgCheckSquircle = ({ size = 24, ...props }: WebIconProps) => (
+  <svg fill="none" viewBox="0 0 24 24" width={size} height={size} {...props}>
+    <path
+      fill={props.color}
+      fillRule="evenodd"
+      d="M21.998 16.996c-.012 2.178-.108 3.356-.877 4.125s-1.947.865-4.125.877L16 22H8c-2.652 0-4.06 0-4.95-.724l-.171-.155c-.769-.769-.865-1.947-.877-4.125L2 16V8c0-2.652 0-4.06.724-4.95l.155-.171C3.758 2 5.172 2 8 2h8l.996.002c2.178.012 3.356.108 4.125.877C22 3.758 22 5.172 22 8v8zM18.09 8.463a.75.75 0 0 0-1.18-.926l-6.278 7.99a.25.25 0 0 1-.395-.002l-3.143-4.07a.75.75 0 0 0-1.188.916l3.145 4.071a1.75 1.75 0 0 0 2.76.012z"
+      clipRule="evenodd"
+    />
+  </svg>
+);
+export default SvgCheckSquircle;

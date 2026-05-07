@@ -1,0 +1,16 @@
+src/
+assets/
+
+svgr-template.js
+index-template.js
+svgo.config.js
+tsconfig.json
+
+__tests__/
+.prettierrc
+.eslintrc*
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store

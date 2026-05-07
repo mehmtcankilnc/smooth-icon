@@ -1,0 +1,14 @@
+import * as React from "react";
+import type { SVGProps } from "react";
+export interface WebIconProps extends React.SVGProps<SVGSVGElement> {
+  size?: number | string;
+}
+const SvgBaloon = ({ size = 24, ...props }: WebIconProps) => (
+  <svg fill="none" viewBox="0 0 24 24" width={size} height={size} {...props}>
+    <path
+      fill={props.color}
+      d="M11.5 2c3.314 0 6 3.134 6 7 0 3.262-1.913 6.003-4.502 6.78L13 16c0 .471 0 .707-.146.854-.118.117-.294.14-.605.144l.001.002a3.25 3.25 0 0 0 3.25 3.25h2a.75.75 0 0 1 0 1.5h-2A4.75 4.75 0 0 1 10.75 17v-.002c-.31-.004-.486-.027-.604-.145C10 16.708 10 16.472 10 16l.001-.22C7.413 15.002 5.5 12.261 5.5 9c0-3.866 2.686-7 6-7"
+    />
+  </svg>
+);
+export default SvgBaloon;

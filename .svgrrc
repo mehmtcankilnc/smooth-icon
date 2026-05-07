@@ -1,0 +1,26 @@
+{
+  "replaceAttrValues": {
+    "#000": "{props.color}",
+    "#000000": "{props.color}",
+    "black": "{props.color}"
+  },
+  "svgProps": {
+    "width": "{size}",
+    "height": "{size}"
+  },
+  "svgoConfig": {
+    "plugins": [
+      {
+        "name": "preset-default",
+        "params": {
+          "overrides": {
+            "removeViewBox": false
+          }
+        }
+      },
+      "removeDimensions",
+      "removeXMLNS"
+    ]
+  },
+  "typescript": true
+}

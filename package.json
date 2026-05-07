@@ -1,0 +1,40 @@
+{
+  "name": "smooth-icon",
+  "version": "1.0.0",
+  "description": "Customizable SVG icon library for React Native & TypeScript",
+  "main": "lib/components/index.js",
+  "types": "lib/components/index.d.ts",
+  "author": "Mehmetcan Kılınç (mehmtcankilinc@gmail.com)",
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "icons",
+    "svg",
+    "typescript",
+    "smooth-icons"
+  ],
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "scripts": {
+    "build:web": "svgr --template svgr-template-web.js --index-template index-template.js --out-dir src/components --ext tsx assets",
+    "build:native": "svgr --native --template svgr-template-native.js --out-dir src/components --ext native.tsx assets",
+    "build": "npm run build:web && npm run build:native && tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-svg": ">=12.0.0"
+  },
+  "devDependencies": {
+    "@svgr/cli": "^8.1.0",
+    "@types/react": "^19.2.13",
+    "@types/react-native": "^0.72.8",
+    "react": "^19.2.4",
+    "react-native": "^0.83.1",
+    "react-native-svg": "^15.15.2",
+    "typescript": "^5.9.3"
+  }
+}
