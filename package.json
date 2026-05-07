@@ -1,7 +1,7 @@
 {
   "name": "smooth-icon",
-  "version": "1.0.0",
-  "description": "Customizable SVG icon library for React Native & TypeScript",
+  "version": "1.0.1",
+  "description": "Customizable SVG icon library for React & React Native built with TypeScript",
   "main": "lib/components/index.js",
   "types": "lib/components/index.d.ts",
   "author": "Mehmetcan Kılınç (mehmtcankilinc@gmail.com)",
