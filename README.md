@@ -5,7 +5,7 @@
 ## ✨ Features
 
 - 🚀 **Universal:** 100% compatible with both web (React/Next.js) and mobile (React Native/Expo).
-- 🎨 **Customizable:** Easily adjust the size, color, and `strokeWidth` properties to fit your design perfectly.
+- 🎨 **Customizable:** Easily adjust the size and color properties to fit your design perfectly.
 - ⚡ **Tree-Shaking:** Only the icons you actually use are included in your final bundle. Zero bloat.
 - 🔍 **TypeScript Support:** Built with TypeScript to provide an excellent developer experience with full auto-completion (Intellisense).
 
